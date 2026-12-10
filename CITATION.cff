@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Shaheen"
+title: "ViT-Small LoRA Change Detection Pipeline for Remote Sensing"
+version: 1.0.0
+date-released: 2026-12-10
+preferred-citation:
+  type: conference-paper
+  authors:
+    - family-names: "Shaheen"
+  title: "Parameter-Efficient Fine-Tuning of Vision Transformers for Season-Invariant Building Change Detection"
+  collection-title: "IEEE International Geoscience and Remote Sensing Symposium (IGARSS)"
+  year: 2026
